@@ -1,0 +1,9 @@
+{
+  "name": "tortugas-coffee-co-robertsdale-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Tortuga's Coffee Co. — hand-roasted organic coffee shop, 21951 Highway 59 S, Robertsdale AL. Template v2 multi-page build (2026-12-01, t_711e1e9a).",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" }
+}

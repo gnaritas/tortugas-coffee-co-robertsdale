@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /open
+
+Sitemap: https://tortugas-coffee-co-robertsdale-demo.up.railway.app/sitemap.xml
