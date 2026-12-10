@@ -178,8 +178,8 @@ PAGES["index.html"] = (
       '<p>Tortuga&rsquo;s comes from Heather and Mark Lindsey &mdash; the pair behind Southern Shores Coffee in Gulf Shores. They moved the roasting pans up the coast looking for a different kind of coffee town.</p>'
       '<p>&ldquo;We wanted to find a town, a nice, smaller town, where people know everybody. Where there was a need,&rdquo; Heather Lindsey told Gulf Coast Media &mdash; and the need was breakfast options and a place for ice cream.</p>'
       '<p>So now both live on Highway 59 South, six days of early mornings and a Sunday morning close behind.</p></div>'
-      '<div class="quote"><p>&ldquo;We didn&rsquo;t see a lot of breakfast options for people&hellip; some ice cream. We didn&rsquo;t have any ice cream options in this area, and we love Robertsdale.&rdquo;</p>'
-      '<footer>&mdash; Heather Lindsey, co-owner, quoted by Gulf Coast Media, December 1, 2026</footer></div>'
+      '<div class="attrib"><p>&ldquo;We didn&rsquo;t see a lot of breakfast options for people&hellip; some ice cream. We didn&rsquo;t have any ice cream options in this area, and we love Robertsdale.&rdquo;</p>'
+      '<p class="who">&mdash; Heather Lindsey, co-owner, quoted by Gulf Coast Media, December 1, 2026</p></div>'
       "</div></section>"
     + '<div class="hrule" aria-hidden="true"></div>'
     + '<section class="block"><div class="wrap">'
@@ -262,7 +262,7 @@ PAGES["bushwacker-coffee-robertsdale.html"] = (
     + '<article class="card"><span class="bean" aria-hidden="true"></span><h3>And whatever else the board pours</h3><p>Fresh-brewed coffee, and an expanded drinks menu built around customizable dirty sodas.</p><a class="more" href="/dirty-soda-ice-cream-robertsdale">See the sodas &rarr;</a></article></div>'
     + '<div class="faq"><details open><summary>Do you still serve Southern Shores&rsquo; coffee?</summary><p>Yes &mdash; Gulf Coast Media&rsquo;s December 1, 2026 story says the team serves all the coffee Southern Shores fans loved, bushwacker included.</p></details>'
     + '<details><summary>Is the coffee organic?</summary><p>The shop roasts by hand and describes its coffee as organic on its own social pages.</p></details>'
-    + '<details><summary>Where exactly are you?</summary><p>21951 Highway 59 S, Greer&rsquo;s shopping center, Robertsdale, AL 36567 &mdash; open ' + HRS_PLAIN + ".</p></details></div>"
+    + '<details><summary>Where exactly are you?</summary><p>21951 Highway 59 S, Greer&rsquo;s shopping center, Robertsdale, AL 36567 &mdash; open ' + HRS_PLAIN + ".</p></details></div></section>"
     + '<p style="margin:26px 0 30px"><a class="btn" href="/menu">Full menu</a> &nbsp; <a class="btn ghost" style="color:var(--sea);border-color:var(--sea2)" href="/contact">Contact &amp; directions</a></p>'
     + "</div></main>" + FOOTER + "</body></html>"
 )
@@ -284,7 +284,7 @@ PAGES["dirty-soda-ice-cream-robertsdale.html"] = (
     + '<section class="msec"><h3>Dirty soda, your way</h3><p class="who">Customizable</p><ul class="mi"><li><strong>Built to order</strong><small>&ldquo;Customizable dirty sodas,&rdquo; per Gulf Coast Media &mdash; tell the counter what you like and they build it.</small></li></ul></section>'
     + '<section class="msec"><h3>12 flavors of ice cream</h3><p class="who">The scoop counter</p><ul class="mi"><li><strong>Twelve flavors</strong><small>Reported by Gulf Coast Media at the shop&rsquo;s opening coverage, December 1, 2026.</small></li><li><strong>Pair it</strong><small>Cake pops and muffins come out of the same case.</small></li></ul></section></div>'
     + '<p class="smallnote" style="margin-top:16px">Flavor list rotates &mdash; whatever is in the case, the counter will tell you.</p>'
-    + '<p style="margin:26px 0 30px"><a class="btn" href="/menu">Full menu</a> &nbsp; <a class="btn ghost" style="color:var(--sea);border-color:var(--sea2)" href="/contact">Contact &amp; directions</a></p>'
+    + '<p style="margin:26px 0 30px"><a class="btn" href="/menu">Full menu</a> &nbsp; <a class="btn ghost" style="color:var(--sea);border-color:var(--sea2)" href="/contact">Contact &amp; directions</a></p></section>'
     + "</div></main>" + FOOTER + "</body></html>"
 )
 
@@ -325,7 +325,7 @@ PAGES["privacy.html"] = (
     + '<p style="margin:0 0 16px">The contact form sends what you type &mdash; your name, and optionally a phone number and email, plus your message &mdash; directly to the shop&rsquo;s inbox so the team can answer you. It is not sold, shared, or used for marketing lists.</p>'
     + '<p style="margin:0 0 16px">The directions map on this site is served by Google Maps. When you load the map, Google may record your IP address like it does for any embedded page.</p>'
     + '<p style="margin:0 0 16px">To ask for your form message to be deleted, email <a href="mailto:' + EMAIL + '">' + EMAIL + "</a> and say so.</p>"
-    + '<p style="margin:0"><strong>Tortuga&rsquo;s Coffee Co.</strong><br>21951 Highway 59 S, Robertsdale, AL 36567</p>'
+    + '<p style="margin:0"><strong>Tortuga&rsquo;s Coffee Co.</strong><br>21951 Highway 59 S, Robertsdale, AL 36567</p></section>'
     + "</div></main>" + FOOTER + "</body></html>"
 )
 
