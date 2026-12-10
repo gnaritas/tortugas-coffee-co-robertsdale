@@ -1,0 +1,52 @@
+{
+ "slug": "tortugas-coffee-co-robertsdale",
+ "biz": "Tortuga's Coffee Co.",
+ "detail_name": "Tortuga coffee",
+ "matched_name": "Tortuga coffee",
+ "matched_addr": "21951 AL-59 G, Robertsdale, AL 36567",
+ "fid": "0x889a6d7a551e82fd:0xec66f6c4a1faa67",
+ "source": "google-maps-listing (shop's own GBP photos; full 6-photo harvest backup photos_receipt.gbp-harvest-2026-12-09.bak.json)",
+ "harvested": "2026-12-09T18:18:34-0800",
+ "selected": "2026-12-09T18:25:00-0800",
+ "signage_note": "4/6 GBP listing photos shipped, all vision-checked: photo-1 exterior w/ 'TORTUGA COFFEE' sign + NOW OPEN banner (sign reads the short brand variant 'Tortuga Coffee' \u2014 the shop's own sign, GBP listing name 'Tortuga coffee', address 21951 AL-59 G exact match, NOT a rebrand trap); 3 menu boards (coffee/breakfast/ice-cream) carry no business name but pirate-nautical theme consistent with the shop and items match Gulf Coast Media opening coverage (cake pops, muffins, chicken & waffles, biscuits, bagel sandwiches, dirty sodas, ice cream). EXCLUDED: photo-2 logo/mug mockup graphic (logo graphics don't count as shop photos), photo-4 second exterior same facade (duplicate view), photo-3/5/6 originals >128KB recompressed to q40-62 (legibility verified via contact sheet).",
+ "count": 4,
+ "photos": [
+  {
+   "file": "photo-1.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLeOaEJ3fW0vp20gkjU_HjiOlriSP6OmeqKGqgNFdWwGgCrYM7NyVRUD9vbdZB6PzG8JUk-j7Se0kfErlhI3SGcnuMY75SU5-oBZsD7yCQTUu23nLhZmxslU430Dqyn_KnKQD5_Wztr_5O4G=w900-h675-p-k-no",
+   "bytes": 123994,
+   "w": 900,
+   "h": 675,
+   "sha256": "ae8f92c173e96999",
+   "alt": "Tortuga's Coffee Co. storefront at 21951 Highway 59 S, Robertsdale \u2014 pirate-skull TORTUGA COFFEE sign, NOW OPEN banner, neon OPEN sign and patio seating"
+  },
+  {
+   "file": "photo-6.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcQqXp_oK7_FkYsGqvPSuBXQUOLoAhw6bB7952MjOPoqcdMmN89oeEAmmk3KBHFmgyNvULhO9ShGhNY6SB-iXBau76y4UCdaF0eMfbqcvQt-2hsg_3L8IyreCigYt54LM56DW_yEN8quOmO=w900-h675-p-k-no",
+   "bytes": 105221,
+   "w": 900,
+   "h": 675,
+   "sha256": "fd83d527e33d3689",
+   "alt": "Tortuga's Coffee Co. coffee menu board \u2014 hot and iced coffees, frappes including the Cold Brew Bushwacker, and coffee syrup flavors"
+  },
+  {
+   "file": "photo-5.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLf3EC--GjjgDdYB4TovcoM1PrlYZjjtXzwo_jRGL3at51dCGmF424yz7pJ4UKe-05l1KmxL4KPVoBd0JOp4YjTIkqIZUU5B0_YpAmyNTQoA4PugsiOkzxKcVfqt3-LcMPELUtH-JmQ54Lq3=w900-h675-p-k-no",
+   "bytes": 114182,
+   "w": 900,
+   "h": 675,
+   "sha256": "16e7f0b04c449caa",
+   "alt": "Tortuga's Coffee Co. breakfast menu board \u2014 biscuit, bagel and waffle sandwiches, chicken and waffles, and breakfast pizza"
+  },
+  {
+   "file": "photo-3.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcwJP-l229RUS_W2GsIOPDPdCy-5WVpfCtXZm6plIgauKpIluZX27tE2xPhvY_mvoKpxQEnmvsGabvp7EfRgY_2cM74FHFqx1yGTHPiED97gDRTQvzClWPNzpfBlDrQ8SeTi_LxYDq3BAxF=w900-h675-p-k-no",
+   "bytes": 119171,
+   "w": 900,
+   "h": 675,
+   "sha256": "74dfacc5254cb517",
+   "alt": "Tortuga's Coffee Co. ice cream and sweets menu \u2014 scoops, banana split and affogato, danish pastries, cake pops and muffins"
+  }
+ ],
+ "photos_available_on_listing": 7
+}

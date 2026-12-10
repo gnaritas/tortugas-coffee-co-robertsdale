@@ -55,6 +55,7 @@ def nav(active):
         '<a href="/menu"' + cls("/menu") + '>Menu</a>'
         '<a href="/bushwacker-coffee-robertsdale"' + cls("/bushwacker-coffee-robertsdale") + '>Bushwacker Coffee</a>'
         '<a href="/dirty-soda-ice-cream-robertsdale"' + cls("/dirty-soda-ice-cream-robertsdale") + '>Dirty Soda &amp; Ice Cream</a>'
+        '<a href="/#photos">Photos</a>'
         '<a href="/contact"' + cls("/contact") + '>Contact</a>'
         '<a class="btn" href="/contact">Visit us</a>'
         '</nav></div></header>'

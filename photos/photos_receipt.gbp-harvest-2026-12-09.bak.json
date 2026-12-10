@@ -1,0 +1,62 @@
+{
+ "slug": "tortugas-coffee-co-robertsdale",
+ "biz": "Tortuga's Coffee Co.",
+ "detail_name": "Tortuga coffee",
+ "matched_name": "Tortuga coffee",
+ "matched_addr": "21951 AL-59 G, Robertsdale, AL 36567",
+ "fid": "0x889a6d7a551e82fd:0xec66f6c4a1faa67",
+ "source": "google-maps-listing",
+ "harvested": "2026-12-09T18:18:34-0800",
+ "count": 6,
+ "photos": [
+  {
+   "file": "photo-1.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLeOaEJ3fW0vp20gkjU_HjiOlriSP6OmeqKGqgNFdWwGgCrYM7NyVRUD9vbdZB6PzG8JUk-j7Se0kfErlhI3SGcnuMY75SU5-oBZsD7yCQTUu23nLhZmxslU430Dqyn_KnKQD5_Wztr_5O4G=w900-h675-p-k-no",
+   "bytes": 132088,
+   "w": 900,
+   "h": 675,
+   "sha256": "79542f6872fddd76"
+  },
+  {
+   "file": "photo-2.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLd-wDh1vkDUfcuBR7Au3ytE16NDGC14S2O05DYvlWtUyC6qcrioKeG6ah-zNoVtY6d2LGpS7wWM8PpLtetuTVNwfWR0TDDDdG6w1UNymQEAJPIml4Wqpa2SSIVG7WzU3hkO8gFVQr6foh0=w900-h675-p-k-no",
+   "bytes": 127251,
+   "w": 900,
+   "h": 675,
+   "sha256": "8e3e845878dd572b"
+  },
+  {
+   "file": "photo-3.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcwJP-l229RUS_W2GsIOPDPdCy-5WVpfCtXZm6plIgauKpIluZX27tE2xPhvY_mvoKpxQEnmvsGabvp7EfRgY_2cM74FHFqx1yGTHPiED97gDRTQvzClWPNzpfBlDrQ8SeTi_LxYDq3BAxF=w900-h675-p-k-no",
+   "bytes": 269307,
+   "w": 900,
+   "h": 675,
+   "sha256": "0b80e4776fe1fb95"
+  },
+  {
+   "file": "photo-4.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfHUEyFsEgm-DPx0S8DxLCV_gqLUv5iJWn30cBA8MuApmWi3ECBNvWhs9XBUQih764hQUT0AF5jh1D0aOAx8Q31kkzrUNqo3_ZcnKftfnT0xc4gGflKMQH00kUgp9mbxMZ875jOXrnGkKw=w900-h675-p-k-no",
+   "bytes": 119246,
+   "w": 900,
+   "h": 675,
+   "sha256": "f09462931a9520e3"
+  },
+  {
+   "file": "photo-5.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLf3EC--GjjgDdYB4TovcoM1PrlYZjjtXzwo_jRGL3at51dCGmF424yz7pJ4UKe-05l1KmxL4KPVoBd0JOp4YjTIkqIZUU5B0_YpAmyNTQoA4PugsiOkzxKcVfqt3-LcMPELUtH-JmQ54Lq3=w900-h675-p-k-no",
+   "bytes": 251454,
+   "w": 900,
+   "h": 675,
+   "sha256": "3e7dbc46a188ff45"
+  },
+  {
+   "file": "photo-6.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcQqXp_oK7_FkYsGqvPSuBXQUOLoAhw6bB7952MjOPoqcdMmN89oeEAmmk3KBHFmgyNvULhO9ShGhNY6SB-iXBau76y4UCdaF0eMfbqcvQt-2hsg_3L8IyreCigYt54LM56DW_yEN8quOmO=w900-h675-p-k-no",
+   "bytes": 240660,
+   "w": 900,
+   "h": 675,
+   "sha256": "2a4b54f2a2511291"
+  }
+ ],
+ "photos_available_on_listing": 7
+}
